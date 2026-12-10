@@ -2,6 +2,14 @@
 
 **Zibbits Books** is a read-along storybook app for kids, made by **TradeCraft Devs**. Kids swipe to turn the pages, and each page is read aloud. Tap any word to hear just that word.
 
+## What's inside
+
+- Story books with the Zibbits, in English and Spanish.
+- The Great Zibbits Adventure: 12 books, one for each Zibbits world.
+- Safety books and "Be Smart" books with Smarty.
+- Meet the Zibbits: tap a Zibbit to hear its name.
+- No accounts. Nothing about your child leaves the device.
+
 This repository only holds downloads and release notes. It has no source code.
 
 ## Download

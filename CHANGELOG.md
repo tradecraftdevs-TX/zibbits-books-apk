@@ -2,6 +2,19 @@
 
 All notable changes to Zibbits Books. Newest version on top.
 
+## v0.8.6
+
+### Fixed
+- Pictures now match the story: the people and Zibbits look the same on every page, and the numbers in the text match what you see.
+- Stories are shorter and easier to follow. They no longer stop to describe every Zibbit.
+- A few words are now read more clearly.
+
+### Improved
+- New "Be Smart" shelf with 4 books with Smarty: why learning is fun, how rain works, how trees work, and how gravity works.
+- The 3 Safety books are clearer, and each one ends with a short review page.
+- New "Meet the Zibbits" book: tap any of the 518 Zibbits to see and hear its name.
+- Zibbits names are always said in English, also when the app is in Spanish.
+
 ## v0.8.5
 
 ### Fixed
