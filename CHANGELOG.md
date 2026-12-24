@@ -2,6 +2,13 @@
 
 All notable changes to Zibbits Books. Newest version on top.
 
+## v0.8.7
+
+### New
+- New pictures with all three kids, Raizo, Zuri, and Milo, across the stories.
+- A new start screen with the three kids.
+- Two new Be Smart books with Smarty: Why Sleep Is So Important, and Clean Hands and Bright Smiles.
+
 ## v0.8.6
 
 ### Fixed
