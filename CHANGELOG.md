@@ -2,6 +2,11 @@
 
 All notable changes to Zibbits Books. Newest version on top.
 
+## v0.8.9
+
+### New
+- Five new world stories to read and listen to in English and Spanish: Forest, Sea, Sky, Dino Valley, and the very first Candy Land book.
+
 ## v0.8.8
 
 ### New

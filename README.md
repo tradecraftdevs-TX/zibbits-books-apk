@@ -12,11 +12,9 @@
 
 This repository only holds downloads and release notes. It has no source code.
 
-## What's new in v0.8.8
+## What's new in v0.8.9
 
-- New full-body start screen featuring Raizo, Zuri, and Milo.
-- Choose from all three kids (Raizo, Zuri, or Milo) with updated avatars.
-- Refreshed book covers and story illustrations with more lively poses across the saga and Be Smart books.
+- Five new world stories to read and listen to in English and Spanish: Forest, Sea, Sky, Dino Valley, and the very first Candy Land book.
 
 ## Download
 
