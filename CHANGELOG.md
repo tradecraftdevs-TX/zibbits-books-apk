@@ -2,6 +2,13 @@
 
 All notable changes to Zibbits Books. Newest version on top.
 
+## v0.8.8
+
+### New
+- New full-body start screen featuring Raizo, Zuri, and Milo.
+- Choose from all three kids (Raizo, Zuri, or Milo) with updated avatars.
+- Refreshed book covers and story illustrations with more lively poses across the saga and Be Smart books.
+
 ## v0.8.7
 
 ### New
